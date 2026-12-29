@@ -1,5 +1,11 @@
 [
     {
+        "versionName": "3.0.1",
+        "versionCode": 32,
+        "apkUrl": "https://ghproxy.io/https://github.com/Jarvay/workpaper-android/releases/download/v3.0.1/workpaper-v3.0.1.apk",
+        "desc": "修了点bug"
+    },
+    {
         "versionName": "3.0.0-beta",
         "versionCode": 31,
         "apkUrl": "https://ghfast.top/https://github.com/Jarvay/workpaper-android/releases/download/v3.0.0-beta/workpaper-v3.0.0-beta.apk",
